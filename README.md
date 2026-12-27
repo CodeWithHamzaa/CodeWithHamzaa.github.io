@@ -1,44 +1,13 @@
-# 🌐 [My Portfolio Website](https://codewithhamzaa.github.io/)
+# Abdul Hameed, portfolio
 
-Welcome to my personal portfolio! This repository contains the code for my portfolio website that showcases my skills, projects, and experience as a full-stack developer.
+My portfolio site: https://codewithhamzaa.github.io/
 
----
+Plain HTML, CSS and JavaScript. There is no build step and nothing is loaded from other websites, except a project that you open with "Try it here".
 
-## 🚀 **About Me**
+- `index.html` is the content
+- `style.css` holds the dark and light themes
+- `site.js` runs the release slider, the theme switch, the project window and the contact form
 
-I am a dedicated software engineer with expertise in:
-- **Frontend**: HTML, CSS, JavaScript, TypeScript, Bootstrap, Tailwind CSS
-- **Backend**: Node.js, Python, Next.js
-- **Database**: MySQL, SQL Server
-- **Tools**: Git, GitHub, Deployment, SEO, Data Modeling
+To see it on your computer, run `python3 -m http.server` in this folder and open http://localhost:8000.
 
-I hold a 1-year undergraduate diploma in software engineering from NED University and have practical experience from working as a full-stack developer and freelancer.
-
----
-
-## 📂 **Portfolio Overview**
-
-On my portfolio, you can explore:
-- **Projects**: A collection of my work, including full-stack applications and web development projects.
-- **Skills**: A summary of my technical abilities and tools I work with.
-- **Experience**: My professional journey, internships, and freelance contributions.
-
----
-
-## 🛠 **Technologies Used**
-
-This portfolio was built using:
-- **HTML5**
-- **CSS3**
-- **JavaScript**
-- **Tailwind CSS**
-- **Next.js** (for SSR and routing)
-- **GitHub Pages** (for hosting)
-
----
-
-## 📈 **How to Use This Repository**
-
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/CodeWithHamzaa/portfolio.git
+Fonts: Manrope and JetBrains Mono, both under the SIL Open Font License.
